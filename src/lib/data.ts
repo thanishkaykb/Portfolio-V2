@@ -354,12 +354,23 @@ export type Anthology = {
   publisher: string;
   isbn: string;
   href: string;
-  cover: string;
+  /** Cover image path. Left out when no cover file is available yet. */
+  cover?: string;
   note: string;
+  /** Card label; defaults to "Anthology". */
+  label?: string;
 };
 
-/** Two published anthologies; covers come from the shared cover-page folder. */
+/** My own poetry book first, then the two anthologies I am published in. */
 export const anthologies: Anthology[] = [
+  {
+    title: "A Geography of Absence",
+    publisher: "Writer's Pocket",
+    isbn: "978-93-7903-728-8",
+    href: "https://amzn.in/d/09b0SgqG",
+    label: "Poetry book",
+    note: "My first very own poetry book, published with Writer's Pocket.",
+  },
   {
     title: "Some Feelings Don't Expire",
     publisher: "Writer's Pocket",

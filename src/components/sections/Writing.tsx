@@ -20,7 +20,7 @@ import {
 } from "../../lib/overlayHistory";
 
 const facts = [
-  { value: "02", label: "Anthologies in print" },
+  { value: "03", label: "Books in print" },
   { value: "44", label: "Poems in the collection" },
   { value: "06", label: "Times of India features" },
 ];
@@ -431,7 +431,7 @@ export function PoetryShowcase() {
                 <span className="text-gold">the browser</span><span aria-hidden="true">.</span>
               </>
             }
-            sub="I am a published anthology poet: two collections with Writer's Pocket, a 44 poem collection of my own, and six poems printed in The Times of India."
+            sub="I am a published poet: my first solo poetry book, A Geography of Absence, and two anthologies with Writer's Pocket, a 44 poem collection of my own, and six poems printed in The Times of India."
           />
         </div>
 
@@ -477,17 +477,32 @@ export function PoetryShowcase() {
               rel="noreferrer noopener"
               className="group block w-[104px] shrink-0 self-start overflow-hidden border border-line sm:w-[124px] md:w-[140px]"
             >
-              <img
-                src={book.cover}
-                alt={`Front cover of ${book.title}, published by ${book.publisher}`}
-                loading="lazy"
-                style={{ objectPosition: "right center" }}
-                className="aspect-[620/996] w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
-              />
+              {book.cover ? (
+                <img
+                  src={book.cover}
+                  alt={`Front cover of ${book.title}, published by ${book.publisher}`}
+                  loading="lazy"
+                  style={{ objectPosition: "right center" }}
+                  className="aspect-[620/996] w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                />
+              ) : (
+                // No cover file yet: a plain typographic cover, not a fake photo.
+                <div className="flex aspect-[620/996] w-full flex-col justify-between bg-gradient-to-b from-ink-2 via-ink to-ink-2 p-2.5 transition-transform duration-700 group-hover:scale-[1.04]">
+                  <span className="font-mono text-[6px] uppercase tracking-[0.2em] text-gold/80">
+                    Poetry
+                  </span>
+                  <span className="display text-[13px] leading-[1.05] text-bone">
+                    A Geography of <span className="text-gold">Absence</span>
+                  </span>
+                  <span className="font-mono text-[6px] uppercase tracking-[0.16em] text-muted">
+                    Thanishka Yogesh
+                  </span>
+                </div>
+              )}
             </a>
             <div className="flex min-w-0 flex-1 flex-col">
               <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-gold/80">
-                Anthology · {book.publisher}
+                {book.label ?? "Anthology"} · {book.publisher}
               </p>
               <h3 className="mt-1.5 text-base leading-tight text-bone md:text-lg">{book.title}</h3>
               <p className="mt-2 text-xs leading-relaxed text-muted">{book.note}</p>
