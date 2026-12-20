@@ -69,7 +69,7 @@ export const doors: DoorCategory[] = [
       { name: "HTML & CSS", note: "Semantic structure and typography" },
       { name: "Vercel", note: "Deployment and previews" },
     ],
-    projectSlugs: ["paimana-ai", "intellect-hack-2026", "one-nation-one-portal"],
+    projectSlugs: ["meikural-sabha", "paimana-ai", "intellect-hack-2026", "one-nation-one-portal"],
   },
   {
     id: "creative-development",
@@ -578,6 +578,57 @@ export type Project = {
 
 const catalog: Project[] = [
   {
+    slug: "meikural-sabha",
+    name: "MeiKural Sabha",
+    kind: "Civic tech · Full-stack · 1st prize",
+    year: "2026",
+    tagline: "A citizen-verified Gram Sabha, built for transparency.",
+    problem:
+      "Gram Sabha meetings run on paper attendance, scattered records and decisions that are hard to see. Citizens cannot easily follow what their Panchayat decided, and officials have no simple way to prove a meeting was valid.",
+    description:
+      "MeiKural Sabha (மெய்க்குரல் சபா, 'the people's voice') is a multilingual digital governance platform for Gram Sabhas and Panchayats. It brings meetings, citizen-verified attendance, tamper-evident resolutions, budgets, grievances, health camps, women's welfare schemes and Panchayat Advancement Index data into one place, with separate portals for citizens and officials. The project won 1st place in AICTE Rural Internship 4.0, Theme 8, at Sri Sairam Techno Incubator Foundation.",
+    features: [
+      "Citizen portal and official portal with role-based access",
+      "Gram Sabha meetings with room codes and digital minutes",
+      "Citizen-verified attendance, plus AI headcount from photos (YOLO11s on ONNX Runtime) with face blurring",
+      "Quorum checks for Tamil Nadu rules: population-based minimum, one-third women, seven clear days' notice",
+      "Tamper-evident resolutions using a SHA-256 hash chain",
+      "Panchayat budget records and citizen-facing financial transparency",
+      "Grievance submission, tracking and official review",
+      "Community health camps and Health ReportMate: AI explanations of medical reports in 12 languages, family health profiles, reminders and consent-based sharing",
+      "Women's welfare schemes and emergency helplines",
+      "Panchayat Advancement Index data for 12,525 village panchayats across Tamil Nadu",
+      "12-language interface with right-to-left support, text size and high-contrast options",
+      "Installable Progressive Web App with offline access to cached resources",
+    ],
+    tech: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "SQLite",
+      "Neon",
+      "YOLO11s",
+      "ONNX Runtime",
+      "Google Gemini API",
+      "Sarvam AI",
+      "Twilio",
+      "Resend",
+      "Vercel",
+      "Render",
+      "PWA",
+    ],
+    contribution:
+      "One of three contributors, with Nithish Kumar S and Kartikeyan A. The team won 1st place in AICTE Rural Internship 4.0, Theme 8, at Sri Sairam Techno Incubator Foundation.",
+    repo: "https://github.com/thanishkaykb/MeiKural-Sabha",
+    live: "https://meikural-sabha.vercel.app/",
+    featured: true,
+    motif: "civic",
+    accent: "#FFC928",
+  },
+  {
     slug: "paimana-ai",
     name: "PAIMANA AI",
     kind: "AI · Infrastructure",
@@ -825,11 +876,13 @@ const catalog: Project[] = [
 ];
 
 /**
- * Showcase order, set by Thanishka: PAIMANA AI leads, then Intellect Hack 2026,
- * Silent Voices Seen and CongestiQ AI, then the rest. Every section maps over
- * `projects`, so this single list keeps the work in the same order everywhere.
+ * Showcase order, set by Thanishka: MeiKural Sabha leads, then PAIMANA AI,
+ * Intellect Hack 2026, Silent Voices Seen and CongestiQ AI, then the rest.
+ * Every section maps over `projects`, so this single list keeps the work in the
+ * same order everywhere.
  */
 const projectOrder = [
+  "meikural-sabha",
   "paimana-ai",
   "intellect-hack-2026",
   "silent-voices-seen",
@@ -946,11 +999,27 @@ export const timeline: TimelineEntry[] = [
     tags: ["IEEE", "Volunteering", "Outreach"],
   },
   {
+    period: "Oct 2025 to Nov 2026",
+    title: "Leo Club of Sterling Society 2025-26",
+    org: "LEO Club International",
+    body: "Member of the Leo Club of Sterling Society for the 2025-26 year, taking part in the club's service and community activities.",
+    tags: ["Community", "Volunteering", "Leo Club"],
+  },
+  {
     period: "Dec 2025 to Jan 2026",
     title: "Web Development and Designing Intern",
     org: "Oasis Infobyte",
     body: "Developed and styled web interfaces with modern front-end frameworks, focusing on layout, responsive behaviour and visual consistency across screen sizes.",
     tags: ["Internship", "Front-end", "CSS"],
+    link: "https://www.linkedin.com/in/thanishka-yogesh",
+    linkLabel: "LinkedIn",
+  },
+  {
+    period: "Dec 2025 to Jan 2026",
+    title: "Python Programming Intern",
+    org: "Oasis Infobyte",
+    body: "Completed a second internship track at Oasis Infobyte, working on Python programming tasks alongside the web development role.",
+    tags: ["Internship", "Python"],
     link: "https://www.linkedin.com/in/thanishka-yogesh",
     linkLabel: "LinkedIn",
   },
@@ -964,11 +1033,38 @@ export const timeline: TimelineEntry[] = [
     linkLabel: "LinkedIn",
   },
   {
+    period: "Dec 2025 to Mar 2026",
+    title: "Human Resources Intern",
+    org: "Missile Man Scientific and Research Publications",
+    body: "Supported the human resources side of a scientific and research publication team.",
+    tags: ["Internship", "HR"],
+    link: "https://www.linkedin.com/in/thanishka-yogesh",
+    linkLabel: "LinkedIn",
+  },
+  {
     period: "Jan 2026 to Feb 2026",
     title: "Full-Stack Web Development Intern",
     org: "Prodigy InfoTech",
     body: "Built full-stack web applications using HTML/CSS, JavaScript and Node.js, working across the interface and the server side of each task.",
     tags: ["Internship", "Node.js", "JavaScript"],
+    link: "https://www.linkedin.com/in/thanishka-yogesh",
+    linkLabel: "LinkedIn",
+  },
+  {
+    period: "Jan 2026 onwards",
+    title: "Event Coordinator and Social Media Manager",
+    org: "IGNITERS",
+    body: "Coordinate events and manage social media for IGNITERS.",
+    tags: ["Events", "Social media", "Coordinator"],
+    link: "https://www.linkedin.com/in/thanishka-yogesh",
+    linkLabel: "LinkedIn",
+  },
+  {
+    period: "Jan 2026 to Apr 2026",
+    title: "Campus Ambassador",
+    org: "HCL GUVI",
+    body: "Campus Ambassador for HCL GUVI, representing the platform on campus.",
+    tags: ["Campus Ambassador", "Community"],
     link: "https://www.linkedin.com/in/thanishka-yogesh",
     linkLabel: "LinkedIn",
   },
@@ -982,11 +1078,31 @@ export const timeline: TimelineEntry[] = [
     linkLabel: "GitHub",
   },
   {
-    period: "Apr 2026",
+    period: "Apr 2026 onwards",
     title: "Student Ambassador",
     org: "Microsoft Learn Student Ambassador, Google Student Ambassador 2026 · GeeksforGeeks Campus Mantri",
-    body: "Selected as an MLSA Associate and a Google Student Ambassador in the same month, joining global student programmes for campus leaders building technical communities. Also a GeeksforGeeks Campus Mantri from June 2026.",
+    body: "Selected as a Google Student Ambassador'26 in April 2026 and a Microsoft Student Ambassador the same month, then an MLSA Associate - BETA from May 2026. Also a GeeksforGeeks Campus Mantri from June 2026, joining global student programmes for campus leaders building technical communities.",
     tags: ["Leadership", "Community", "MLSA"],
+    link: "https://www.linkedin.com/in/thanishka-yogesh",
+    linkLabel: "LinkedIn",
+  },
+  {
+    period: "May 2026 onwards",
+    title: "Outreach Committee member",
+    org: "IEEE Returning Mothers Conference 2026",
+    body: "Responsible for communication between the outreach committee and the publicity committee for the IEEE Returning Mothers Conference 2026.",
+    tags: ["IEEE", "Outreach", "Conference"],
+    link: "https://www.linkedin.com/in/thanishka-yogesh",
+    linkLabel: "LinkedIn",
+  },
+  {
+    period: "2026",
+    title: "1st Prize, AICTE Rural Internship 4.0",
+    org: "Theme 8 · Sri Sairam Techno Incubator Foundation",
+    body: "Won 1st place in AICTE Rural Internship 4.0, Theme 8, with MeiKural Sabha: a multilingual Gram Sabha and Panchayat governance platform built with Nithish Kumar S and Kartikeyan A.",
+    tags: ["1st Prize", "AICTE", "Civic tech"],
+    link: "https://github.com/thanishkaykb/MeiKural-Sabha",
+    linkLabel: "GitHub",
   },
   {
     period: "2026",
@@ -1005,24 +1121,35 @@ export const timeline: TimelineEntry[] = [
     linkLabel: "Event website",
   },
   {
-    period: "2026 onwards",
-    title: "MAGIC member at Unnat Bharat Abhiyan",
+    period: "Oct 2025 onwards",
+    title: "Unnat Bharat Abhiyan",
     org: "Unnat Bharat Abhiyan, Sri Sairam Engineering College",
-    body: "As a MAGIC Member of Unnat Bharat Abhiyan (UBA), I serve as the Advocate for Sirukalathur, supporting community engagement and village development initiatives. I work towards understanding local needs and encouraging initiatives that contribute to sustainable community development.",
+    body: "Joined as a volunteer in October 2025, then the Design Team Member from January 2026. Since October 2026 I serve as Advocate - Magic Member for Sirukalathur, supporting community engagement and village development initiatives, understanding local needs and encouraging sustainable community development.",
     tags: ["Community", "MAGIC", "UBA"],
+    link: "https://www.linkedin.com/in/thanishka-yogesh",
+    linkLabel: "LinkedIn",
   },
   {
-    period: "2026 onwards",
-    title: "MAGIC member at UiAutomisticx Club",
-    org: "UiAutomisticx Club",
-    body: "MAGIC member at UiAutomisticx Club, where I am the Mastermind. I will make a big contribution here and drive real change in this club.",
+    period: "Aug 2026 onwards",
+    title: "Mastermind - Magic Member",
+    org: "Sairam UiAutomistix Club",
+    body: "Mastermind - Magic Member at Sairam UiAutomistix Club since August 2026. I will make a big contribution here and drive real change in this club.",
     tags: ["Community", "MAGIC", "UiAutomisticx"],
+    link: "https://www.linkedin.com/in/thanishka-yogesh",
+    linkLabel: "LinkedIn",
   },
 ];
 
 export const yogaCertificate = "/assets/images/yoga-certificate.jpg";
 
 export const honors: { title: string; detail: string; link?: string; linkLabel?: string }[] = [
+  {
+    title: "1st Prize, AICTE Rural Internship 4.0",
+    detail:
+      "Theme 8 · Sri Sairam Techno Incubator Foundation · team MeiKural Sabha",
+    link: "https://github.com/thanishkaykb/MeiKural-Sabha",
+    linkLabel: "GitHub",
+  },
   {
     title: "2nd Prize, Code Carnival 2K26",
     detail: "SIMATS Engineering · 8-hour hackathon · team lead on CongestiQ AI",
@@ -1141,4 +1268,6 @@ export const drivePoems: DrivePoem[] = [
   { n: 40, title: "The Stranger I Once Knew", href: "https://drive.google.com/file/d/1au1vLWVeKeSs8L0TJONLgMGRIf5_AzbL/view" },
   { n: 41, title: "The Colour You Left Behind", href: "https://drive.google.com/file/d/1GvzCzbL3ZPiAwnM9_hCeMsTHu-CwtvZ_/view" },
   { n: 42, title: "Uncounted", href: "https://drive.google.com/file/d/1aUPMhhyuuZl39OXYy3ezIpe2pAmVyfIY/view" },
+  { n: 43, title: "Little Things", href: "" },
+  { n: 44, title: "Where Love Stayed", href: "" },
 ];

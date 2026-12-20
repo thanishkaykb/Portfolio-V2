@@ -1,5 +1,5 @@
 /**
- * The 42-poem collection, as text, so a reader can read a poem on the page
+ * The 44-poem collection, as text, so a reader can read a poem on the page
  * instead of opening a document.
  *
  * Taken from the collection's own files in the shared Drive folder: poems 36
@@ -51,5 +51,192 @@ export const poemTexts: Record<number, string> = {
   39: "There is a silence \njust before a forest remembers it was once an ocean. \n\nNot quiet \nno, \nmore like the pause in a lung \nwhen the world forgets how to breathe. \n\nI heard it today. \n\nIt was hiding between the honk of traffic \nand the stubborn hum of a ceiling fan, \nfolded neatly \nlike a letter no one dared to open. \n\nInside it, \nthe Earth was clearing its throat. \n\nNot to shout. \nNever to shout. \nIt has learned \nwe only listen to explosions. \n\nInstead, it whispered \nthrough the cracked lips of dry rivers, \nthrough leaves rehearsing their final fall, \nthrough a mountain that sighed \nand called it erosion. \n\n“Do you remember me \nbefore you named me resource?” \n\nI tried to answer, \nbut my voice came out shaped like plastic. \n\nIt asked again, softer this time, \nlike a mother asking a child \nwhy they’ve forgotten her face. \n\n“Do you remember \nwhen your footsteps were apologies, \nnot ownership?” \n\nSomewhere, \na glacier loosened its grip on time. \nSomewhere, \na fish swallowed a sky made of oil \nand mistook it for night. \n\nI wanted to say \nwe didn’t mean to become this loud, \nthis heavy, \nthis endlessly taking thing \n\nbut even that felt like theft. \n\nBecause meaning well \nhas never planted a tree. \n\nThe Earth did not accuse me. \nThat would have been easier. \n\nInstead, \nit showed me a seed. \n\nJust one. \nNo speeches, \nno punishments, \nno apocalypse rehearsals— \n\njust a quiet insistence: \nbegin again. \n\nAnd in that moment, \nI understood something terrifying \n\nThe Earth does not need saving. \n\nIt needs remembering. \n\nAnd we— \nwe are the ones \non the brink of forgetting \nhow to belong to it. \n\nSo tonight, \nI will sit with the silence again. \n\nNot to write. \nNot to fix. \nNot to perform hope \nlike it’s a borrowed costume. \n\nBut to listen \nuntil my heartbeat \nlearns the language of soil. \n\nUntil my breath \nstops sounding like ownership. \n\nUntil I can answer \nwithout plastic in my mouth.",
   40: "My mom, \nshe still asks me \n\"Are you guys still fighting? \nWhy is there an ego between you guys?\" \n\nOh dear, \nwhat do I tell her? \nHow do I tell her? \n\nHow do I tell her \nthat you asked me \nnot to say hi, \nnot to say bye \nwhen we meet in real life? \n\nHow do I tell her \nthat we are supposed to walk past each other \nlike strangers, \nwhen once, \nyou made me feel home? \n\nIt's so cruel \nthat I have to keep my tears inside, \nswallow every word, \nand pretend that nothing really matters. \n\nWhy is there a restriction for everything? \nWhy can't I simply say \nthat I miss you? \n\nOh good... \nHow are you able to walk with another girl? \nLike nothing really happened... \n\nWas I really \njust another speck of dust \nfloating through your life? \n\nLook at you being all happy \nwith everyone you wanted around you. \n\nBut what was I? \nWas I that easy to forget? \n\nPlease teach me how to move on, \nbecause \nI think you have succeeded in your part. \nMeanwhile, \nI miserably failed mine. \n\nWhy is it so hard \njust for me? \n\nWhy do you have to leave? \nWhy did you leave me this soon? \n\nAnd why am I still here, \ntrying to find my way back \nto a place \nthat only existed \nwhen you were in it? \n\nHow do I look at you \nlike I never knew you, \nwhen I still remember \nhow it felt \nto be known by you?",
   41: "It began with a handshake beneath the Chennai rain, \na girl in yellow, a boy dressed in black, \none umbrella sheltering two strangers, \nand a name you gave me, \nYellow Girl, before I knew I would become her. \n\nWe walked from ZOHO to KFC as the world disappeared, \ntalking about everything, saying almost nothing, \nand somewhere between the rain and the railway tracks, \nmy heart mistook coincidence for destiny, \nand called it love. \n\nYou became the seat I searched for in every room, \nthe hand I reached for while crossing every road, \nthe voice that stayed awake with me till morning, \nthe boy who made ordinary days feel infinite, \nwithout knowing I was making you my universe. \n\nThen came Chitlapakkam Lake, \nyour hand around my waist, my first kiss beneath the sky, \nand for a moment, I believed firsts were prophecies, \nthat the first person to open your heart \nwould be the person who stayed. \n\nI went to your home with borrowed excuses, \na project, a drafter, anything that sounded believable, \nwhen all I really wanted was your arms around me, \nmy hands around your neck, yours around my waist, \nand the world becoming quiet inside that hug. \n\nI lied to my parents just to find my way to you, \ndressed my longing in excuses they would believe, \nwhile you dressed your meetings with her in lies of your own, \nI was breaking rules just to be beside you, \nyou were breaking my trust to be beside someone else. \n\nYou were my safest place, \nwhich is perhaps the cruelest paradox of all, \nbecause the place where I learned to feel protected \nbecame the place from which I learned \nhow fragile protection can be. \n\nThere was a scent that belonged only to you, \nunexplainable, addictive, strangely comforting, \nand whenever I held you, kissed you, or simply stood near, \nit quieted every worry inside me, \nas though my heart knew your presence before I did. \n\nI wanted hands, you gave me hunger, \nI wanted forever, you gave me moments, \nI wanted to be chosen, not merely wanted, \nyet I kept mistaking physical closeness for love, \nbecause even a fragment of you felt better than absence. \n\nYou took my first kiss, my first touch, my first surrender, \nnot because they were stolen, but because I trusted you, \nI placed pieces of myself into hands I thought were home, \nand when you left, I called those pieces lost, \nas though love could possess what it once received. \n\nYou told me I wasn't your type, \nthat my body was not the shape you desired, \nand suddenly I began measuring my worth \nagainst every girl who stood beside you, \nforgetting that beauty was never meant to be a competition. \n\nOrange Cat became a shadow between our sentences, \nother girls became ghosts inside my jealousy, \nand every hand you held that wasn't mine \nmade me wonder whether I was ever the one, \nor merely the road back to someone else. \n\nI was your Yellow Girl, \nand now she is your Orange Cat, \ntwo colours carrying two different histories, \nwhile I stand between them wondering \nwhich colour I was supposed to be. \n\nMaybe I was loved, maybe I was useful, \nmaybe I was only a chapter you never meant to keep, \nmaybe I was just a shelter until you found your home, \na place to rest until your heart found somewhere else, \nand perhaps the cruelest thing is that I may never know. \n\nThe soup of the soup of the soup of the duck, \nhow many times can something be used before it loses its \nmeaning? \nI wonder if I was ever the meal, or merely what was left, \na passing taste in a story you were never hungry to finish, \nwhile I mistook every little piece of you for love. \n\nWas I your home, or merely your shelter, \na place to rest before you found your way elsewhere? \nI made a home of every piece of you, \nwhile you were only passing through mine, \nand I never knew the difference until you left. \n\nYou moved on like time had forgiven you, \nwhile I remained where you left me, \nlearning that the heart has no calendar, \nthat knowing someone is wrong for you \ndoesn't teach the soul how to stop wanting them. \n\nWas none of the pain I carried ever visible to you, \nthe pieces of myself I gave that I had never shown before? \nI gave you what I could never give another, \nyet you look through me now as though I were a stranger, \na dead ghost wandering through a life where I once belonged. \n\nAnd now I watch you laugh with someone else, \nyour hands finding hers as though they were always meant to, \nwhile I wonder how your effort went from nothing to \neverything, \nhow you became capable of giving her \neverything I spent my heart begging you for. \n\nI wanted one last birthday with you, \none ordinary day, a movie, a walk, your hand in mine, \none last wish from the boy who once called me Yellow Girl, \nbut some dreams are not broken by tragedy, \nthey simply never get the chance to exist. \n\nSo I will carry the rain, \nthe train, the lake, the black shirt, the yellow, \nthe first kiss, the last hug, the impossible questions, \nand the boy who was once my safest place \nand became my hardest goodbye. \n\nPerhaps love is not always possession, \nperhaps some people arrive only to reveal \nhow deeply we are capable of feeling, \nand perhaps losing you is not losing myself, \nbut finally learning where I end and you begin. \n\nBecause before you called me Yellow Girl, \nI was Thanishka, and I will be after you too, \nyou may have touched my firsts, \nbut you do not own my becoming, \nand I am still here.",
-  42: "I walked around again and again,  \nCounting new faces one by one.  \nBut then I went back to those moments  \nWhen I was one of them.  \n\nThe terror of those people circling around me.  \nNow I know your cycle,  \nAnd it's never going to be me again.  \n\nAnd I know those chairs are never really permanent.  \nFor all those forgotten footsteps,  \nYou'll remember us, won't you..?"
+  42: "I walked around again and again,  \nCounting new faces one by one.  \nBut then I went back to those moments  \nWhen I was one of them.  \n\nThe terror of those people circling around me.  \nNow I know your cycle,  \nAnd it's never going to be me again.  \n\nAnd I know those chairs are never really permanent.  \nFor all those forgotten footsteps,  \nYou'll remember us, won't you..?",
+  43: "Back then while at school\nMy friend and I used to wave at people from bus.\nToday while going back to home from college\nI saw few kids waiting in their bus\nWaving their hands to us.\nNo one responded.\nBut I did, the smile in her face\nIt was pure bliss.\nI saw the younger me in her\nIt made my day, probably hers too.",
+  44: `Life was never particularly gentle with me.
+It gave me days painted in colours I couldn't name,
+mornings when the world felt impossibly beautiful,
+and nights when even my own thoughts
+were too heavy to carry.
+
+There were chapters I wish I could unread,
+conversations I wish had ended differently,
+people I wish had stayed,
+and versions of myself I had to let go of
+before I could learn to become someone new.
+
+I have known the kind of happiness
+that makes you forget to check the time,
+and the kind of sadness
+that makes you wish time would stop.
+
+I have questioned my worth,
+my appearance, my choices, my place in people's lives.
+I have stood in front of mirrors
+and struggled to see what others so effortlessly see in me.
+
+I have forgotten how to be kind to myself
+on days when the world felt particularly unkind.
+
+But somewhere between all those broken days,
+there were people.
+
+People who stayed when I had nothing interesting to say,
+who listened to stories I had told a hundred times,
+who noticed the silence behind my laughter,
+who made ordinary afternoons worth remembering.
+
+People who called me pretty
+on days I couldn't bring myself to believe it,
+who reminded me that I was capable
+when I had almost convinced myself otherwise,
+who saw something beautiful in me
+even when I was busy searching for everything wrong.
+
+To my family,
+thank you for being the place I return to,
+for loving me through every version of myself,
+even the ones I didn't particularly know how to love.
+
+To my friends,
+thank you for turning random days into memories,
+for the ridiculous laughter, the endless conversations,
+the unexpected hugs, the little reassurances,
+and for making life feel less like something to survive
+and more like something worth experiencing.
+
+And to every person who has ever made me feel wanted,
+included, appreciated, beautiful, or enough,
+I hope you know that you have left
+little pieces of happiness in places
+where I once thought happiness had disappeared.
+
+You probably don't realise
+how much your smallest gestures have meant to me.
+
+A message at the right time.
+A compliment I remembered for weeks.
+A hand reaching out without being asked.
+A laugh that interrupted a terrible day.
+A simple, "Are you okay?"
+when I wasn't particularly good at admitting that I wasn't.
+
+You might have forgotten those moments.
+I haven't.
+
+Because while life was busy teaching me
+how easily things can fall apart,
+you were quietly teaching me
+how beautifully people can hold each other together.
+
+And perhaps that is what I want
+the last pages of this chapter to remember.
+
+Not just the people who left,
+not just the things that hurt,
+not just the nights I spent wondering
+whether I was ever enough.
+
+But the people who made me feel
+that I never had to earn my place in this world.
+
+The people who loved me without requiring perfection,
+who celebrated me without competition,
+who made room for me at their tables,
+in their conversations,
+in their photographs,
+and in their lives.
+
+I hope I have made you feel
+even half as loved as you have made me feel.
+
+I hope I have been a safe place for you, too.
+
+I hope my laughter has found its way into your difficult days,
+that my presence has meant something,
+that somewhere in your collection of memories,
+there is a little piece of happiness
+that has my name written on it.
+
+Because I am proud.
+
+Proud of the people I get to call mine.
+
+Proud of the family that raised me,
+the friends who grew alongside me,
+and every beautiful soul
+who crossed my path and decided to stay.
+
+And if someone were to ask me
+whether life has been kind to me,
+I wouldn't know how to answer.
+
+It has hurt me.
+It has surprised me.
+It has taken things I thought I couldn't live without
+and introduced me to things I never knew I needed.
+
+But it has also given me you.
+
+And somehow,
+that makes even the difficult chapters
+a little easier to hold.
+
+So here's to every person
+who held my hand without knowing I was falling,
+who reminded me of my light when I couldn't find it,
+who made me laugh until my stomach hurt,
+and who loved me in ways
+I will probably spend the rest of my life learning to appreciate.
+
+If these pages are ever read again,
+I hope they remember this:
+
+I was not just a girl who survived her sadness.
+
+I was a girl who was surrounded by love,
+sometimes too distracted by her storms to notice
+just how many people were holding umbrellas.
+
+And to all of you,
+my people, my home away from home,
+my favourite parts of an otherwise unpredictable story,
+
+Thank you for staying.
+
+Thank you for making this life mine.
+
+Thank you for making me feel beautiful.
+
+Thank you for making me feel worthy.
+
+Thank you for giving me reasons to smile
+that had nothing to do with yesterday
+and everything to do with tomorrow.
+
+I don't know what the next chapter holds.
+
+I don't know which roads we will take,
+which photographs we will look back at,
+or how many more versions of ourselves
+we will get to meet along the way.
+
+But if I get to carry even a little of you
+into every chapter that follows,
+I think I will be alright.
+
+And when I finally close this book,
+I don't want the last line to be about heartbreak,
+or about someone who couldn't love me right.
+
+I want it to be about all of you.
+
+Because after everything,
+after every storm, every goodbye, every beginning,
+I think the most beautiful thing life ever gave me
+was the people I got to call mine.
+
+With all the love I have,
+
+to all the love that found me.`,
 };

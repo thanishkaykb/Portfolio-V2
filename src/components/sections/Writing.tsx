@@ -21,7 +21,7 @@ import {
 
 const facts = [
   { value: "02", label: "Anthologies in print" },
-  { value: "42", label: "Poems in the collection" },
+  { value: "44", label: "Poems in the collection" },
   { value: "06", label: "Times of India features" },
 ];
 
@@ -431,7 +431,7 @@ export function PoetryShowcase() {
                 <span className="text-gold">the browser</span><span aria-hidden="true">.</span>
               </>
             }
-            sub="I am a published anthology poet: two collections with Writer's Pocket, a 42 poem collection of my own, and six poems printed in The Times of India."
+            sub="I am a published anthology poet: two collections with Writer's Pocket, a 44 poem collection of my own, and six poems printed in The Times of India."
           />
         </div>
 
@@ -583,7 +583,7 @@ export function PoetryShowcase() {
               The full collection
             </p>
             <p className="font-mono text-[9px] uppercase tracking-[0.16em] text-muted">
-              42 poems · tap to read
+              44 poems · tap to read
             </p>
           </div>
           <ol className="mt-4 grid grid-cols-1 gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
