@@ -368,6 +368,7 @@ export const anthologies: Anthology[] = [
     publisher: "Writer's Pocket",
     isbn: "978-93-7903-728-8",
     href: "https://amzn.in/d/09b0SgqG",
+    cover: "/writing/cover-geography.jpg",
     label: "Poetry book",
     note: "My first very own poetry book, published with Writer's Pocket.",
   },
